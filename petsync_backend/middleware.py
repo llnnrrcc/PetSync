@@ -38,7 +38,7 @@ class PetSyncFirewall(BaseHTTPMiddleware):
         check_parts = [path]
         
         # Get all query parameter values (not keys)
-        for key, value in request.query_params.items():
+        for value in request.query_params.values():
             check_parts.append(unquote(str(value)).lower())
         
         check_string = " ".join(check_parts)
