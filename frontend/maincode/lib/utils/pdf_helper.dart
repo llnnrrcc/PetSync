@@ -3,7 +3,7 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 import 'dart:typed_data';
-import 'package:flutter/material.dart' show DateTimeRange;
+import 'package:material_ui/material_ui.dart' show DateTimeRange;
 
 class PdfHelper {
   static Future<void> generateReport(String petName, String metricName, Map<String, dynamic> data, Uint8List chartImage, {DateTimeRange? dateRange}) async {

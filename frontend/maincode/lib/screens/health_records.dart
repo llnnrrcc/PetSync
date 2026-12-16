@@ -5,9 +5,10 @@
 /// SharedPreferences with per-pet storage keys. Supports document upload with platform-specific
 /// handling (web stores metadata only; native platforms store files to device storage).
 /// Pet name syncing ensures the header updates when the pet is renamed from other screens.
+library;
 
 import 'dart:convert';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:path/path.dart' as p;
@@ -278,7 +279,7 @@ class _HealthRecordsPageState extends State<HealthRecordsPage> {
   }
 
   /// Syncs the pet name from SharedPreferences to detect renames made on other screens.
-  /// Parses petId as int to construct the key (pet_name_<id>), compares with current name,
+  /// Parses petId as int to construct the key (`pet_name_<id>`), compares with current name,
   /// and triggers setState if different. Checks mounted before async operations to prevent
   /// setState calls on unmounted widgets.
   Future<void> _syncPetName() async {

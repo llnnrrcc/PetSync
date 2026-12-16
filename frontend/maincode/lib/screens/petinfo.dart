@@ -2,7 +2,7 @@
 // It fetches species data from PetInfoService and presents it with expandable
 // information cards covering breed info, care tips, diet, health issues, etc.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../services/pet_info_service.dart';
 import '../utils/url_helper.dart';

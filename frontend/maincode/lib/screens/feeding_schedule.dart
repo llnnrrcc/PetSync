@@ -3,7 +3,7 @@
 // Merges backend seeded data with user modifications stored locally, with proper conflict resolution.
 // Features calendar view, week navigation, upcoming feedings preview, and notification scheduling.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:maincode/screens/route_observer.dart';
 import 'package:maincode/widgets/app_drawer.dart';
 import 'package:maincode/services/pet_service.dart';

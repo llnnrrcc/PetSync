@@ -1,7 +1,7 @@
 // This page allows users to register a new pet by entering its name(s) and selecting a species/breed.
 // On successful registration, it navigates to the dashboard with the newly created pet selected.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:maincode/services/pet_service.dart';
 import 'package:maincode/screens/dashboard.dart'; // Ensure this path matches your project structure
 

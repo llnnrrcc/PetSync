@@ -1,7 +1,7 @@
 // This page handles user authentication and login. On successful login, it syncs reminders,
 // clears all onboarding hints, and navigates to the dashboard.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:maincode/screens/register.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../services/auth_service.dart';

@@ -3,7 +3,7 @@
 // onboarding hints for first-time users, and integration with notifications service.
 
 import 'dart:convert';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:maincode/screens/petinfo.dart';
 import 'package:maincode/screens/recentlylogged.dart';
 import 'package:maincode/screens/metrics.dart';

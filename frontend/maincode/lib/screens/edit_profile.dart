@@ -2,7 +2,7 @@
 // Fields are initially read-only and enable for editing when user taps "Change Account Info" button.
 // Changes are persisted to SharedPreferences and user is navigated back to dashboard on success.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:maincode/widgets/app_drawer.dart';
 import 'package:maincode/services/auth_service.dart';

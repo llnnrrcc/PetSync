@@ -4,7 +4,7 @@
 // it takes petId and metric as parameters, fetches the analysis from the backend, and displays it.
 
 import 'dart:convert';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:fl_chart/fl_chart.dart'; 
 import 'package:maincode/services/pet_service.dart';
 import 'package:maincode/utils/pdf_helper.dart';

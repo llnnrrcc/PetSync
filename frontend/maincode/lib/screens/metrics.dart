@@ -2,7 +2,7 @@
 // setting targets, and creating custom metrics. Handles unit conversions (ml/L, mins/hrs, kg/g)
 // and alerts users when values deviate significantly from targets.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:convert';
